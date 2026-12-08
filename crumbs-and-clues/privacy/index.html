@@ -9,32 +9,57 @@
 <body>
 <main>
 <h1>Crumbs &amp; Clues: Privacy Policy</h1>
-<p class="meta">Last updated: 21 November 2026</p>
+<p class="meta">Last updated: 9 December 2026</p>
 
 <p>Crumbs &amp; Clues ("the game") is made by <strong>Whirlee Panda Studios</strong> ("we", "us"), based in Australia. This policy explains what information the game collects, why, and the choices you have. We handle personal information in line with the Australian Privacy Principles in the <em>Privacy Act 1988</em> (Cth), and, for players in the European Economic Area and the United Kingdom, the GDPR and UK GDPR.</p>
 
 <h2>The short version</h2>
 
 <ul>
-<li>You don't create an account, and we don't ask for your name, email or other personal details.</li>
-<li>Your progress is saved <strong>on your device</strong>.</li>
-<li>The game shows <strong>optional rewarded ads</strong>. Our ad partners collect device information, including your device's advertising ID, to show and measure ads. You choose whether ads may be personalised, and can change that in <strong>Settings → Privacy choices</strong>.</li>
-<li>We use <strong>Google Analytics for Firebase</strong> to understand how the game is played (for example, which chapter you've reached), so we can balance and improve it. Your privacy choice covers this too, and you can turn it off at any time.</li>
+<li>We don't ask for your name, email or other personal details. To back up your progress, the game creates a <strong>cloud account</strong> for you automatically (an anonymous ID, no sign-up).</li>
+<li>Your progress is saved <strong>on your device</strong>, and from version 1.3 also <strong>backed up to the cloud</strong> (Google Firebase, in the EU). On Android, when you're signed in to <strong>Google Play Games</strong>, it can come back after a reinstall or on a new phone. You can delete the cloud copy and the cloud account in <strong>Settings → Delete cloud save</strong>.</li>
+<li>The game is for <strong>everyone</strong>. The first time you play, it asks your <strong>age group</strong> (under 13, 13 to 17, or 18 or over) and uses the answer on your device to decide which ads, analytics and features you get. Children get a safer version: no analytics, no personalised ads and no advertising ID.</li>
+<li>The game shows <strong>optional rewarded ads</strong>. For adults and teens, our ad partners collect device information, including your device's advertising ID, to show and measure ads. You choose whether ads may be personalised, and can change that in <strong>Settings → Privacy choices</strong>.</li>
+<li>For adults and teens who allow it, we use <strong>Google Analytics for Firebase</strong> to understand how the game is played (for example, which chapter you've reached), so we can balance and improve it. Your privacy choice covers this too, and you can turn it off at any time. We never use analytics for children. (One exception for players who update from an older version: on the first launch of version 1.3 over an existing install, Firebase's own automatic session data may be sent before the age question is answered; from then on nothing is sent until the answer is known.)</li>
 <li>If you <strong>choose to send us feedback</strong> from the game, we receive what you write, together with the game version, your device model and the chapter you're on.</li>
-<li>We use <strong>Firebase Crashlytics</strong> to receive crash reports so we can fix bugs.</li>
-<li>Purchases go through <strong>Google Play</strong> or the <strong>Apple App Store</strong>. We never see your payment details.</li>
-<li>The game is not directed at children under 13.</li>
+<li>We use <strong>Firebase Crashlytics</strong> to receive crash reports so we can fix bugs. For adults and teens, crash reports follow your analytics choice: if you say no to analytics, or haven't answered yet, the game sends no crash reports. For children they are on once the age is answered, only to keep the game working.</li>
+<li>Purchases go through <strong>Google Play</strong> or the <strong>Apple App Store</strong>. We never see your payment details. On Android, from version 1.3, when cloud backup is on, our own server checks each purchase with Google before the game delivers it.</li>
+<li>The game is for everyone, including children, with the protections above and in "Children" below.</li>
 </ul>
 
 <h2>Information the game collects</h2>
+
+<h3>Your age group</h3>
+
+<p>The first time you play (and once for players who already had the game), the game asks which <strong>age group</strong> you are in: under 13, 13 to 17, or 18 or over. There is no default and you can close the question without answering, which the game treats as under 13. The game keeps only the group (never a birth date or an exact age) in a small file on your device, to decide whether you are treated as a child (see "Children"). It is not sent to us or to anyone else, and it isn't part of the cloud copy of your save. The game also reads your device's <strong>country</strong> (from the mobile network or SIM, never your location) to apply the age of consent that applies where you are; it is held in memory only and never stored or sent.</p>
 
 <h3>Saved on your device only</h3>
 
 <p>Your game progress (board, currencies, story progress), settings and privacy choice are stored in a file on your device. We don't receive this file. It's removed when you uninstall the game. Your device's own backup service may include it in your personal backups.</p>
 
+<h3>Cloud save (Google Firebase)</h3>
+
+<p>From version 1.3 the game backs up your progress to the cloud with <strong>Firebase Authentication</strong> and <strong>Cloud Firestore</strong>. The game creates a cloud account for this by itself; you don't sign up. On Android, if you're an adult or teen and signed in to <strong>Google Play Games</strong>, the backup is tied to your Play Games account, so your progress can come back after you reinstall the game or move to a new Android phone. For children the game doesn't start Google Play Games at all (it starts only for adults and teens, after the age question), so a child's backup uses the anonymous cloud account. If the phone was already signed in to a Play Games-linked backup before the player said they were under 13 (or the age is unknown), the game signs the phone out of that backup and uses an anonymous one instead. The old Play Games link and its cloud copy stay on our server until you ask us to delete them, and then we do. Without Play Games (for example on iPhone and iPad) the backup protects against data loss, but a reinstall usually starts a new cloud account.</p>
+
+<p>What's stored:</p>
+
+<ul>
+<li>a copy of your <strong>whole save file</strong>, the same as on your device: board, currencies and items, story progress, settings, your <strong>privacy and consent choices</strong>, your <strong>purchase records</strong> (the products you bought and the store's transaction IDs, never payment details) and the save's own random player ID;</li>
+<li>when it was saved, the game version, and a <strong>random ID for this installation</strong> of the game (not a hardware or advertising ID);</li>
+<li>a <strong>Firebase user ID</strong>: a random account ID the game creates without asking for any personal details;</li>
+<li>on Android, if you're signed in to Google Play Games, your <strong>Play Games player ID</strong>, which links the backup to your Play Games account;</li>
+<li>like any Firebase sign-in, Firebase Authentication also receives your device's <strong>IP address</strong>, used by Google to keep sign-in secure and prevent abuse, and basic technical details (device model, OS and SDK versions).</li>
+</ul>
+
+<p>It's stored by Google Firebase in the <strong>European Union</strong> (the EU multi-region). The game keeps the latest copy and up to 5 earlier ones. Each backup is kept until you delete it in the game, and a copy nobody has backed up for <strong>24 months</strong> is deleted automatically: the automatic expiry removes the save copies and the data in them, while an empty account record (the random ID, with no game data) may remain until it is removed on request with your Cloud ID. <strong>Uninstalling the game doesn't delete the cloud copy</strong>: use <strong>Settings → Delete cloud save</strong> first, or see "Delete your cloud data" below. We use this only to keep your progress safe.</p>
+
+<h3>Extra game content (Google Firebase Cloud Storage)</h3>
+
+<p>From version 1.3 some of the game's pictures (for now, the scenery of chapter 8) aren't inside the app. The game downloads them from our storage at <strong>Google Firebase Cloud Storage</strong>, which Google runs for us as our service provider (processor), as with the rest of Firebase: in the background once you start chapter 7, or when you open chapter 8 if they aren't on your device yet. The game sends no ID, account or game data with these downloads. Like any web request, Google receives your device's <strong>IP address</strong>, the <strong>user agent</strong> (the app and your device's software version) and the name of the file asked for, so it can deliver the file. We haven't switched on download logs for our storage, so we don't receive or keep these details, and we don't use them to track you. The files are pictures only. They are kept in the game's download cache on your device, which your device may clear (for example when storage runs low); the game then downloads them again when needed.</p>
+
 <h3>Analytics (Google Analytics for Firebase)</h3>
 
-<p>When analytics is allowed, the game sends gameplay events. For example: a session started, an order was served, a chapter or task was completed, a rewarded ad was offered or watched, or a purchase was made (the product and price, never payment details). Firebase also collects standard technical information, such as:</p>
+<p>When analytics is allowed (never for a child), the game sends gameplay events. For example: a session started, an order was served, a chapter or task was completed, a rewarded ad was offered or watched, or a purchase was made (the product and price, never payment details). Firebase also collects standard technical information, such as:</p>
 
 <ul>
 <li>an app-instance identifier;</li>
@@ -48,11 +73,13 @@
 
 <h3>Crash reports (Firebase Crashlytics)</h3>
 
-<p>If the game crashes, Crashlytics sends a crash report with technical information: the error and where it happened, the device model, operating system version, app version and an installation identifier. We use these reports only to find and fix bugs.</p>
+<p>If the game crashes, or hits a serious error such as a damaged save file, Crashlytics sends a report with technical information: the error and where it happened, the device model, operating system version, app version and an installation identifier. We use these reports only to find and fix bugs. For children they are sent once the age is answered, so we can keep the game working; they carry the device model and installation identifiers (not an advertising ID, analytics events or a name). For adults and teens, crash reports follow your analytics choice: they are sent only if you allowed analytics, so if you said no, or haven't answered yet, the game sends no crash reports.</p>
 
-<h3>Advertising (Unity LevelPlay and its ad networks)</h3>
+<h3>Advertising (Google AdMob for children; Unity LevelPlay and its ad networks for everyone else)</h3>
 
-<p>Rewarded ads are served through <strong>Unity LevelPlay</strong> (Unity Technologies) and the ad networks it works with, currently <strong>Unity Ads</strong>, the <strong>ironSource</strong> exchange (also part of Unity) and <strong>Google AdMob</strong>. To show and measure ads, and to personalise them if you allow it, these partners may collect:</p>
+<p><strong>Children</strong> (see "Children") see rewarded ads from <strong>Google AdMob</strong> alone, in its child-directed mode: never personalised, no advertising ID, and only ad formats and networks that Google certifies for children. The ads are rewarded video only. Google processes the request under its own policy (<a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a>).</p>
+
+<p>For <strong>everyone else</strong>, rewarded ads are served through <strong>Unity LevelPlay</strong> (Unity Technologies) and the ad networks it works with, currently <strong>Unity Ads</strong>, the <strong>ironSource</strong> exchange (also part of Unity) and <strong>Google AdMob</strong>. To show and measure ads, and to personalise them if you allow it, these partners may collect:</p>
 
 <ul>
 <li>your device's advertising ID (Google Advertising ID, or Apple IDFA only if you allow tracking on iOS);</li>
@@ -63,13 +90,15 @@
 
 <p>Their privacy policies apply: Unity (<a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">https://unity.com/legal/game-player-and-app-user-privacy-policy</a>) and Google (<a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a>).</p>
 
-<p>On Android in the EEA, the UK and Switzerland, the game asks for your consent with <strong>Google's consent tool</strong> (Google User Messaging Platform) before personalised ads are shown. If the tool can't load when you first open the game (for example, with no internet), the game asks as soon as it can, and until then shows no personalised ads and sends no analytics. On iPhone and iPad it asks everywhere, with its own question. Elsewhere on Android, ads may be personalised unless you turn this off in <strong>Settings → Privacy choices</strong>. The game stores your choice on your device and passes it to the ad partners.</p>
+<p>On Android in the EEA, the UK and Switzerland, the game asks for your consent with <strong>Google's consent tool</strong> (Google User Messaging Platform) before any ad is shown. If the tool can't load when you first open the game (for example, with no internet), the game shows no ads and sends no analytics that session. Elsewhere, the game asks its own question once. The game stores your choice on your device and passes it to the ad partners. Adults and teens who decline still get ads, not personalised.</p>
 
 <p>Ads are never shown unless you choose to watch one.</p>
 
 <h3>Purchases</h3>
 
 <p>In-app purchases are handled by <strong>Google Play</strong> or the <strong>Apple App Store</strong>. The game receives a purchase receipt so it can deliver your item and restore purchases. We never see your name, payment card or billing details.</p>
+
+<p>On Android, from version 1.3, when cloud backup is on and the game is signed in to its cloud account, the game sends the purchase's <strong>product ID</strong> and Google Play's <strong>purchase token</strong> (a code that identifies that one purchase) to our own server (<strong>Google Firebase Cloud Functions</strong>, in the European Union), which asks Google Play whether the purchase is real and not already used, so forged or reused purchases aren't delivered. The request is signed in as the game's cloud account (see Cloud save). When cloud backup is off, or the game isn't signed in yet, the purchase is checked on your device only and nothing is sent to our server. Our server doesn't store the product ID or the token. Like any web request, Google keeps a standard technical log of the call for 30 days: the time, your device's <strong>IP address</strong>, the <strong>user agent</strong> (the app and your device's software version), how long the server took to answer and whether the call worked, but not the token.</p>
 
 <h3>Feedback you choose to send</h3>
 
@@ -78,7 +107,7 @@
 <ul>
 <li>what you wrote;</li>
 <li>the game version and build;</li>
-<li>your device model;</li>
+<li>your device model (not for children);</li>
 <li>the chapter you're on.</li>
 </ul>
 
@@ -95,21 +124,32 @@
 <h2>Why we use it (legal bases for EEA, UK and Swiss players)</h2>
 
 <ul>
-<li><strong>Personalised ads and analytics:</strong> your consent. You give or refuse it on first launch and can change it at any time.</li>
-<li><strong>Non-personalised ads, crash reports, fraud prevention and security:</strong> our legitimate interest in funding a free game and keeping it working.</li>
+<li><strong>Personalised ads and analytics:</strong> your consent. You give or refuse it on first launch and can change it at any time. Never for children.</li>
+<li><strong>Your age group:</strong> our legitimate interest, and our duty to protect children, in treating a child's game as one (no analytics, no personalised ads, no advertising ID). Only the group is kept, on your device.</li>
+<li><strong>Non-personalised ads, fraud prevention and security:</strong> our legitimate interest in funding a free game and keeping it working (for children: rewarded, non-personalised ads from AdMob alone).</li>
+<li><strong>Crash reports:</strong> for children, our legitimate interest in keeping the game working. For adults and teens, your consent (the analytics choice).</li>
 <li><strong>Game settings (Firebase Remote Config):</strong> our legitimate interest in tuning the game without an update. It fetches game settings and uses no personal data beyond the app-instance identifier.</li>
-<li><strong>Purchases:</strong> to perform our contract with you (delivering what you bought).</li>
+<li><strong>Purchases:</strong> to perform our contract with you (delivering what you bought), and our legitimate interest in preventing fraud (checking a purchase with Google before delivering it).</li>
+<li><strong>Cloud save:</strong> our legitimate interest in keeping your progress safe and bringing it back. You can object at any time by deleting it in the game (<strong>Settings → Delete cloud save</strong>), which also stops the backup on that device.</li>
 <li><strong>Feedback:</strong> your choice to send it, and our legitimate interest in improving the game.</li>
+<li><strong>Extra game content:</strong> our legitimate interest in delivering the game's content to you without making the app bigger. Nothing is sent but the download request itself.</li>
 </ul>
 
 <h2>Your choices</h2>
 
 <ul>
-<li><strong>Personalised ads and analytics:</strong> on Android in the EEA, the UK and Switzerland, the game asks for your consent on first launch through Google's consent tool, where you can allow ads personalisation and analytics separately. On iPhone and iPad the game asks everywhere, with one question that covers both. Elsewhere on Android, personalised ads and analytics are on unless you turn them off. You can change your choice at any time in <strong>Settings → Privacy choices</strong>. If you decline, ads are still available but not personalised, and analytics collection is switched off. Until your choice is known, the game sends no analytics: events from that first session stay on your device and are sent only if analytics is allowed, otherwise they're deleted.</li>
-<li><strong>iOS:</strong> the game asks for permission before using your device's advertising identifier for tracking (App Tracking Transparency). You can change this later in iOS Settings.</li>
+<li><strong>Personalised ads and analytics:</strong> on Android in the EEA, the UK and Switzerland, the game asks for your consent on first launch through Google's consent tool, where you can allow ads personalisation and analytics separately. Elsewhere on Android the game asks its own question once (one answer covers both). Children aren't asked: they get neither. You can change your choice at any time in <strong>Settings → Privacy choices</strong>. If you decline, ads are still available but not personalised, and analytics collection is switched off. Until your choice is known, the game sends no analytics: events from that first session stay on your device and are sent only if analytics is allowed, otherwise they're deleted.</li>
 <li><strong>Android:</strong> you can reset or delete your advertising ID in your device settings.</li>
 <li><strong>Feedback:</strong> sending feedback is optional. To have feedback you sent deleted, email us with roughly when you sent it and what it said.</li>
-<li><strong>Delete your data:</strong> uninstalling the game removes your saved progress. Analytics data isn't linked to your name or email. Google deletes detailed event data automatically after 2 months, and user-level data after 14 months without play (the retention settings for the game's Analytics property). You can also email us (address below), and we'll help where we can identify your data.</li>
+<li><strong>Cloud save:</strong> <strong>Settings → Delete cloud save</strong> deletes the cloud copy of your progress and your cloud account at any time; "Back up my progress" in the same place switches the backup on again.</li>
+<li><strong>Delete your data:</strong> uninstalling the game removes your saved progress on the device, but not the cloud copy (see "Delete your cloud data" below). Analytics data isn't linked to your name or email. Google deletes detailed event data automatically after 2 months, and user-level data after 14 months without play (the retention settings for the game's Analytics property). You can also email us (address below), and we'll help where we can identify your data.</li>
+</ul>
+
+<h2>Delete your cloud data</h2>
+
+<ul>
+<li><strong>In the game:</strong> open <strong>Settings → Delete cloud save</strong>. This deletes your progress from the cloud (all copies) and your cloud account at once; your game on the device stays. If the account can't be removed straight away (for example you're offline), the game finishes it the next time you're online.</li>
+<li><strong>By email</strong>, for example if you no longer have the game: write to <strong><a href="mailto:whirleepandastudios@gmail.com">whirleepandastudios@gmail.com</a></strong> with your <strong>Cloud ID</strong> (shown in <strong>Settings → Cloud save</strong>; tap it to copy) or, on Android, the Google Play Games account you used. We delete the cloud copy and the cloud account within <strong>30 days</strong> and confirm by email.</li>
 </ul>
 
 <h2>Your rights</h2>
@@ -118,15 +158,24 @@
 
 <h2>Children</h2>
 
-<p>The game is rated for general audiences but is <strong>not directed at children under 13</strong>, and we do not knowingly collect personal information from children under 13. If you believe a child has given us information, contact us and we will delete it.</p>
+<p>The game is for everyone and is rated for general audiences, so children may play it. When you say you are <strong>under 13</strong>, close the age question, or are a teenager below the age of digital consent where you live (in some EEA countries that age is higher than 13), the game treats you as a child: it sends <strong>no analytics</strong>, shows only <strong>rewarded, non-personalised ads from Google AdMob</strong> (child-directed, no advertising ID), doesn't start Google Play Games, doesn't show the link to our other game, and sends feedback without your device model. It never asks a child to agree to anything. A child's game still sends the technical data it needs to run, used only to run the game and to find and fix bugs, never for advertising or analytics:</p>
+
+<ul>
+<li><strong>crash reports</strong>, which carry the device model, the operating system and app version and installation identifiers;</li>
+<li>the <strong>cloud save</strong> (an anonymous Firebase user ID and the saved game) and, on Android, the <strong>purchase check</strong> (product ID and Google Play purchase token) while cloud backup is on;</li>
+<li><strong>Remote Config</strong>, which fetches game settings and uses a Firebase installation identifier;</li>
+<li><strong>feedback</strong> the child chooses to send (what they wrote, the game version and the chapter, no device model).</li>
+</ul>
+
+<p>We don't knowingly collect any other personal information from children. (For adults and teens, crash reports follow the analytics choice, so saying no or not answering turns them off; for a child they are on once the age is answered, only to keep the game working.) Parents: if you believe a child has given us information, or you want a child's cloud save deleted, contact us and we will delete it (see "Delete your cloud data").</p>
 
 <h2>Where data is processed</h2>
 
-<p>Our partners (Google, Unity and the app stores) may store and process data outside Australia, including in the United States and other countries where they operate, under their own safeguards (such as the EU Standard Contractual Clauses).</p>
+<p>Our partners (Google, Unity and the app stores) may store and process data outside Australia, including in the United States and other countries where they operate, under their own safeguards (such as the EU Standard Contractual Clauses). Cloud saves are stored by Google Firebase in the European Union, and purchases are checked on Google Firebase servers in the European Union (Google's technical logs of those checks are kept under Google's own terms and may be stored elsewhere). Extra game content is stored by Google Firebase Cloud Storage in the European Union (Google may deliver it through servers near you).</p>
 
 <h2>Changes to this policy</h2>
 
-<p>We'll update this page when the game's data practices change (for example, when cloud save arrives) and change the date above.</p>
+<p>We'll update this page when the game's data practices change (for example, cloud save in version 1.3) and change the date above.</p>
 
 <h2>Contact</h2>
 
